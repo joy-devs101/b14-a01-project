@@ -148,7 +148,6 @@ header .hero-btn {
 }
 
 .card:hover {
-    transform: translateY(-6px);
     box-shadow: 0 15px 35px rgba(11, 27, 44, 0.1);
 }
 
@@ -434,3 +433,7 @@ li::marker {
 .attend-button:hover {
     background-color: #eaf0ff;
 }
+
+/* AI Section END ==================================================== */
+
+footer {}
