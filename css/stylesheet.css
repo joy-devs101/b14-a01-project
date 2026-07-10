@@ -135,3 +135,28 @@ header .hero-btn {
 .card-person-bg {
     font-size: 14px;
 }
+
+/* pricing cards */
+
+.secure-head {
+    text-align: center;
+    font-size: 50px;
+}
+
+.secure-p {
+    font-size: 16px;
+    text-align: center;
+}
+
+.pricing-card-mini-title {
+    font-size: 13px;
+}
+
+.pricing-card-price {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.pricing-card-more-mini {
+    font-size: 13px;
+}
