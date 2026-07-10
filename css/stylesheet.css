@@ -89,7 +89,7 @@ nav li a {
 /* header */
 header {
     background-image: linear-gradient(to right,
-            rgba(0, 0, 0, 0.85),
+            rgb(0, 0, 0),
             rgba(0, 0, 0, 0)), url(../assets/banner.jpg);
     background-repeat: no-repeat;
     background-size: cover;
