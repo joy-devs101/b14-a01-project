@@ -6,12 +6,19 @@
 }
 
 /* common */
-
+.max-width {
+    max-width: 1280px;
+    margin: auto;
+}
 
 /* common colour*/
 
 .background-button-colour {
     background-color: #1D4ED8;
+}
+
+.blue-text {
+    color: #1D4ED8;
 }
 
 .dark-1 {
@@ -84,4 +91,47 @@ header .hero-btn {
     margin-top: 250px;
     padding: 25px 62px;
     font-size: 20px;
+}
+
+/* speaker-sction */
+.speaker-section h1 {
+    text-align: center;
+    margin: 80px;
+    font-size: 60px;
+}
+
+/* card section */
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding-bottom: 100px;
+}
+
+.card {
+    box-shadow: 0 0px 5px rgba(0, 0, 0, 0.118);
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.card-details {
+    padding: 28px;
+    border-radius: 10px;
+}
+
+.card-mini-title {
+    font-size: 12px;
+}
+
+.card-person-name {
+    font-size: 20px;
+}
+
+.card-person-bg {
+    font-size: 14px;
 }
