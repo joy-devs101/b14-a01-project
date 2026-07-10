@@ -11,6 +11,19 @@
     margin: auto;
 }
 
+.card {
+    box-shadow: 0 0px 5px rgba(0, 0, 0, 0.118);
+    border-radius: 10px;
+}
+
+.pricing-btn {
+    background-color: #fff;
+    font-weight: 600;
+    border: 2px solid #1D4ED8;
+    color: #1D4ED8;
+    border-radius: 10px;
+}
+
 /* common colour*/
 
 .background-button-colour {
@@ -19,6 +32,10 @@
 
 .blue-text {
     color: #1D4ED8;
+}
+
+.blue-text-1 {
+    color: #557dea;
 }
 
 .dark-1 {
@@ -31,6 +48,14 @@
 
 .dark-3 {
     color: #888888;
+}
+
+.ash-colour {
+    color: #333333;
+}
+
+.ash-color-1 {
+    color: #ffffffab;
 }
 
 /* nav */
@@ -100,6 +125,14 @@ header .hero-btn {
     font-size: 60px;
 }
 
+.reg-btn {
+    transition: 0.1s ease-in-out;
+}
+
+.reg-btn:hover {
+    background-color: #0e15e1b1;
+}
+
 /* card section */
 
 .card-container {
@@ -110,8 +143,13 @@ header .hero-btn {
 }
 
 .card {
-    box-shadow: 0 0px 5px rgba(0, 0, 0, 0.118);
-    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(11, 27, 44, 0.1);
 }
 
 .card img {
@@ -148,15 +186,251 @@ header .hero-btn {
     text-align: center;
 }
 
+/* pricing card */
+
+.secure-your-spot-container {
+    margin-bottom: 50px;
+}
+
+.secure-head {
+    margin: 20px 0;
+}
+
+.secure-p {
+    margin-top: 14px;
+    margin-bottom: 40px;
+}
+
+.pricing-card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
 .pricing-card-mini-title {
     font-size: 13px;
+}
+
+.pricing-card {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
 }
 
 .pricing-card-price {
     font-size: 45px;
     font-weight: bold;
+    margin: 10px 0;
+}
+
+.pricing-card-2 {
+    background-color: #0D1B2A;
+    color: #fff;
+}
+
+hr {
+    margin: 10px 0;
+}
+
+.pricing-card-btn {
+    margin-top: 20px;
+    padding: 11px 0;
+}
+
+.pricing-card-btn:hover {
+    background-color: #0091ff3a;
+    cursor: pointer;
+}
+
+.pricing-btn-2 {
+    background-color: #1D4ED8;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
 }
 
 .pricing-card-more-mini {
     font-size: 13px;
+}
+
+.card-list-info {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    list-style-position: inside;
+    list-style-type: disc;
+}
+
+li::marker {
+    color: #2563eb;
+}
+
+
+/* Ai generated ====================================================*/
+.why-attend {
+    background-color: #f7f9fc;
+    padding: 100px 20px;
+}
+
+.why-attend-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Section heading */
+
+.section-heading {
+    max-width: 600px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.section-label {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    color: #0b1b2c;
+    font-size: 38px;
+    margin-bottom: 14px;
+}
+
+.section-heading>p:last-child {
+    color: #687386;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Cards container */
+
+.experience-cards {
+    display: flex;
+    gap: 20px;
+}
+
+/* Single card */
+
+.experience-card {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #dfe4ec;
+    border-radius: 10px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.experience-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(11, 27, 44, 0.1);
+}
+
+.card-number {
+    width: 46px;
+    height: 46px;
+    background-color: #edf3ff;
+    color: #2563eb;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 28px;
+}
+
+.experience-card h3 {
+    color: #0b1b2c;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.experience-card p {
+    color: #687386;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 26px;
+}
+
+.experience-card a {
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.experience-card a span {
+    margin-left: 5px;
+}
+
+/* Middle highlighted card */
+
+.featured-card {
+    background-color: #0b1b2c;
+    border-color: #0b1b2c;
+}
+
+.featured-card .card-number {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.featured-card h3 {
+    color: #ffffff;
+}
+
+.featured-card p {
+    color: #b9c2ce;
+}
+
+.featured-card a {
+    color: #ffffff;
+}
+
+/* Bottom banner */
+
+.attend-banner {
+    background-color: #2563eb;
+    border-radius: 12px;
+    margin-top: 30px;
+    padding: 32px 38px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.attend-banner p {
+    color: #bfdbfe;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+}
+
+.attend-banner h3 {
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.attend-button {
+    background-color: #ffffff;
+    color: #0b1b2c;
+    padding: 13px 24px;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.attend-button:hover {
+    background-color: #eaf0ff;
 }
