@@ -436,4 +436,19 @@ li::marker {
 
 /* AI Section END ==================================================== */
 
-footer {}
+footer {
+    background-color: #0D1B2A;
+    padding: 50px 200px;
+    display: flex;
+    color: rgba(255, 255, 255, 0.729);
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+}
+
+.footer-msg {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
